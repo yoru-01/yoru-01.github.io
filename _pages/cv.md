@@ -1,0 +1,11 @@
+---
+layout: cv
+permalink: /cv/
+title: CV
+nav: true
+nav_order: 5
+cv_pdf: Elinor_Poole_Dayan_CV_Jun26.pdf
+description: Last updated June 2026.
+# toc:
+#   sidebar: left
+---

@@ -1,0 +1,67 @@
+"roy":
+  - firstname: ["Deb", "Deb K.", "D. K.", "Deb Roy", "Deb K. Roy", "D Roy"]
+    url: https://www.media.mit.edu/people/dkroy/overview/
+  - firstname: ["Brandon", "Brandon C.", "B. C.", "Brandon Roy", "Brandon C. Roy", "B Roy"]
+    url: https://www.linkedin.com/in/brandon-roy-0152752/
+
+"bakker":
+  - firstname: ["Michiel", "Michiel A.", "M. A.", "Michiel Bakker", "Michiel A. Bakker", "M Bakker"]
+    url: https://miba.dev/
+
+"reddy":
+  - firstname: ["Siva", "Siva Reddy", "S Reddy"]
+    url: https://sivareddy.in/
+"kabbara":
+  - firstname: ["Jad", "Jad Kabbara", "J Kabbara"]
+    url: https://www.mit.edu/~jkabbara/
+
+"krojer":
+  - firstname: ["Benno", "Benno Krojer", "B Krojer"]
+    url: https://bennokrojer.github.io/
+
+
+"meade":
+  - firstname: ["Nicholas", "Nicholas Meade", "N Meade"]
+    url: https://ncmeade.github.io/
+
+
+"fulay":
+  - firstname: ["Suyash", "Suyash Fulay", "S Fulay"]
+    url: https://suyashfulay.com/
+
+"brannon":
+  - firstname: ["William", "Will", "William Brannon", "W Brannon"]
+    url: https://willbrannon.com/
+
+"mohanty":
+  - firstname: ["Shrestha", "S Mohanty"]
+    url: https://shresh02.github.io/
+
+"overney":
+  - firstname: ["Cassandra", "Cassandra Overney", "C Overney"]
+    url: https://coverney.github.io/
+
+"hughes":
+  - firstname: ["Margaret", "Maggie", "Margaret Hughes", "M Hughes"]
+    url: https://m-a-hues.me/
+
+"kessler":
+  - firstname: ["Daniel T", "Daniel", "Daniel T Kessler", "D Kessler"]
+    url: https://www.linkedin.com/in/daniel-kessler-33100a49/
+
+"ganz":
+  - firstname: ["Marshall", "Marshall Ganz", "M Ganz"]
+    url: https://www.hks.harvard.edu/faculty/marshall-ganz
+
+
+"sorensen":
+  - firstname: ["Taylor", "Taylor Sorensen", "T Sorensen"]
+    url: https://tsor13.github.io/
+
+"pei":
+  - firstname: ["Jiaxin", "Jiaxin Pei", "J Pei"]
+    url: https://jiaxin-pei.github.io/
+
+"wu":
+  - firstname: ["Jiayi", "Jiayi Wu", "J Wu"]
+    url: https://jiayiw005.github.io/
